@@ -1,7 +1,7 @@
 # econ
 An econ system for a science fiction world. No AI used at all; which explains the deplorable state of this codebase. 
 
-In keeping with the scope of 7019 (biiiiiiiiiiiiiiiig) I'm developing a model of an economic system 
+In keeping with the scope of 7019 (biiiiiiiiiiiiiiiig) I'm developing a model of an economic system with the following attributes:
 
 - Scarcity
 - Value
