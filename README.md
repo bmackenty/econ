@@ -3,18 +3,18 @@ An econ system for a science fiction world. No AI used at all; which explains th
 
 In keeping with the scope of 7019 (biiiiiiiiiiiiiiiig) I'm developing a model of an economic system 
 
-Scarcity
-Value
-Allocation
-Information
-Trust
-Distance
-Dependency
-Externalities
-Power
-Resilience
-Path dependence
-Coordination
+- Scarcity
+- Value
+- Allocation
+- Information
+- Trust
+- Distance
+- Dependency
+- Externalities
+- Power
+- Resilience
+- Path dependence
+- Coordination
 
 
 In this context an economic actor (that which can exercise meaningful agency within an economic system) are:
